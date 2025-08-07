@@ -1,0 +1,114 @@
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    min-height: 100vh; 
+    margin: 0; 
+    line-height: 1.5; 
+}
+
+/* Header Section */
+header {
+    background-image: linear-gradient(to right, #2563eb, #6d28d9); /* bg-gradient-to-r from-blue-600 to-purple-700 */
+    padding: 1px; 
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+}
+
+.container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem; 
+    padding-right: 1rem; 
+    max-width: 1280px;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.sm\:flex-row {
+    /* On small screens and up */
+    @media (min-width: 640px) {
+        flex-direction: row;
+    }
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.space-y-4 > *:not([hidden]) ~ *:not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+
+.sm\:space-y-0 > *:not([hidden]) ~ *:not([hidden]) {
+    /* On small screens and up */
+    @media (min-width: 640px) {
+        --tw-space-y-reverse: 0;
+        margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
+        margin-bottom: calc(0px * var(--tw-space-y-reverse));
+    }
+}
+
+/* Header Title (h1) */
+h1 {
+    font-size: 1.875rem; /* text-3xl */
+    line-height: 2.25rem; /* text-3xl */
+    font-weight: 800; /* font-extrabold */
+    color: #ffffff; /* text-white */
+    letter-spacing: -0.025em; /* tracking-tight */
+    border-radius: 0.25rem; /* rounded-md */
+}
+
+/* Navigation Buttons (nav and a tags) */
+nav {
+    display: flex; /* flex */
+}
+
+.space-x-4 > *:not([hidden]) ~ *:not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(1rem * var(--tw-space-x-reverse));
+    margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+}
+
+a {
+    padding-left: 1.5rem; /* px-6 */
+    padding-right: 1.5rem; /* px-6 */
+    padding-top: 0.75rem; /* py-3 */
+    padding-bottom: 0.75rem; /* py-3 */
+    background-color: #ffffff; /* bg-white */
+    color: #1d4ed8; /* text-blue-700 */
+    font-weight: 600; /* font-semibold */
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+    transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter; /* transition */
+    transition-duration: 300ms; /* duration-300 */
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); /* ease-in-out */
+    transform: scale(1); /* Initial state for transform hover:scale-105 */
+    text-decoration: none; /* Remove underline from links */
+}
+
+a:hover {
+    background-color: #e5e7eb; /* hover:bg-gray-200 */
+    transform: scale(1.05); /* hover:scale-105 */
+}
+
+a:focus {
+    outline: 2px solid transparent; /* focus:outline-none */
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5); /* focus:ring-2 focus:ring-white focus:ring-opacity-50 */
+}
